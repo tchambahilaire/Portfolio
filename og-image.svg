@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title description">
+  <title id="title">Portfolio de Tchamba Hilaire Rodin</title>
+  <desc id="description">Réseaux &amp; systèmes.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101923"/>
+      <stop offset="1" stop-color="#090d14"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#76efe0"/>
+      <stop offset="1" stop-color="#8eacff"/>
+    </linearGradient>
+    <pattern id="grid" width="52" height="52" patternUnits="userSpaceOnUse">
+      <path d="M52 0H0V52" fill="none" stroke="#a9c5d0" stroke-opacity=".08"/>
+      <circle cx="0" cy="0" r="1.4" fill="#8de8df" fill-opacity=".4"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#background)"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <path d="M0 500H1200" stroke="#5be1d2" stroke-opacity=".22"/>
+  <rect x="92" y="92" width="58" height="58" rx="12" fill="#0d171f" stroke="#5be1d2" stroke-opacity=".65"/>
+  <text x="121" y="129" fill="#5be1d2" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle">TH</text>
+  <text x="92" y="231" fill="#a3b2b9" font-family="Arial,sans-serif" font-size="18" letter-spacing="4">PORTFOLIO · YAOUNDÉ, CAMEROUN</text>
+  <text x="88" y="324" fill="#edf3f4" font-family="Arial,sans-serif" font-size="61" font-weight="700" letter-spacing="-2">Tchamba Hilaire Rodin</text>
+  <text x="92" y="402" fill="url(#accent)" font-family="Arial,sans-serif" font-size="39" font-weight="600">Réseaux &amp; systèmes</text>
+  <text x="92" y="466" fill="#99a9b1" font-family="Arial,sans-serif" font-size="22">Administration · Supervision · Support informatique</text>
+  <g transform="translate(1000 303)" fill="none" stroke="#5be1d2" stroke-opacity=".45">
+    <path d="M0-112 97-56V56L0 112-97 56V-56Z" stroke-width="2"/>
+    <path d="M0-76 66-38V38L0 76-66 38V-38Z" stroke="#8ca4ff" stroke-opacity=".55"/>
+    <path d="M0-112V-76M97-56 66-38M97 56 66 38M0 112V76M-97 56-66 38M-97-56-66-38"/>
+    <circle r="10" fill="#5be1d2" fill-opacity=".75"/>
+    <circle cy="-112" r="4" fill="#8ca4ff"/>
+    <circle cx="97" cy="-56" r="4"/>
+    <circle cx="97" cy="56" r="4" fill="#8ca4ff"/>
+    <circle cy="112" r="4"/>
+    <circle cx="-97" cy="56" r="4" fill="#8ca4ff"/>
+    <circle cx="-97" cy="-56" r="4"/>
+  </g>
+</svg>
