@@ -168,9 +168,16 @@
     .founder-link{color:var(--teal);font:9px var(--mono);white-space:nowrap}
     .cert-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
     .cert-card{display:grid;grid-template-columns:45px 1fr;align-items:center;gap:17px;min-height:135px;padding:23px;border:1px solid var(--line);background:rgba(13,20,29,.72)}
+    a.cert-card{transition:transform .25s,border-color .25s,background .25s}
+    a.cert-card:hover{transform:translateY(-2px);border-color:rgba(91,225,210,.28);background:rgba(16,24,35,.92)}
     .cert-card-mark{display:grid;width:42px;height:42px;place-items:center;border:1px solid rgba(91,225,210,.32);border-radius:8px;color:var(--teal);font:600 17px var(--mono)}
     .cert-card h3{margin:8px 0 5px;font-size:14px}
-    .cert-card p{margin:0;color:#a1afb3;font-size:10px}
+    .cert-card p{margin:0;color:#a1afb3;font-size:10px;line-height:1.7}
+    .cert-link{display:inline-block;margin-top:10px;color:var(--teal);font:8px/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase}
+    .cert-card-media-card{grid-template-columns:1fr;align-items:start;gap:0;padding:0;overflow:hidden}
+    .cert-card-media-card img{display:block;width:100%;aspect-ratio:4/3;object-fit:contain;object-position:center;border-bottom:1px solid var(--line);background:#0b1219;filter:saturate(.92) contrast(1.02)}
+    .cert-card-media-card:hover img{filter:saturate(1) contrast(1.02)}
+    .cert-card-body{padding:20px 22px 22px}
     .projects-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
     .project-card{display:flex;flex-direction:column;gap:14px;min-height:100%;padding:26px;border:1px solid var(--line);background:rgba(13,20,29,.72);transition:transform .25s,border-color .25s,background .25s}
     .project-card:hover{transform:translateY(-2px);border-color:rgba(140,164,255,.28);background:rgba(16,24,35,.92)}
@@ -332,7 +339,7 @@
     <a class="brand" href="#accueil" aria-label="Tchamba Hilaire Rodin, accueil"><span class="brand-mark">TH</span><span class="brand-name">Hilaire Tchamba<b>.</b></span></a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Ouvrir le menu"><span></span><span></span></button>
     <nav class="nav" id="primary-navigation" aria-label="Navigation principale">
-      <a href="#a-propos">À propos</a><a href="#competences">Compétences</a><a href="#stage">Stage</a><a href="#novalabsclan">NOVALABSCLAN</a><a href="#projets">Projets</a><a href="#formation">Formation</a><a href="#activites">Activités</a><a href="#objectif">Objectif</a><a href="#contact">Contact</a><a class="nav-cta" href="Mon%20CV_1787505132279.pdf" download>Télécharger mon CV <span aria-hidden="true">↗</span></a>
+      <a href="#a-propos">À propos</a><a href="#competences">Compétences</a><a href="#stage">Stage</a><a href="#novalabsclan">NOVALABSCLAN</a><a href="#projets">Projets</a><a href="#formation">Formation</a><a href="#activites">Certifications</a><a href="#objectif">Objectif</a><a href="#contact">Contact</a><a class="nav-cta" href="Mon%20CV_1787505132279.pdf" download>Télécharger mon CV <span aria-hidden="true">↗</span></a>
     </nav>
   </header>
   <main id="main">
@@ -356,7 +363,7 @@
       <div class="about-layout">
         <div class="portrait reveal" role="img" aria-label="Monogramme TH"><div class="portrait-grid"></div><i class="portrait-ring"></i><i class="portrait-ring two"></i><span class="portrait-initials">TH</span><span class="portrait-label">MESSAMENDOGO · YAOUNDÉ</span><span class="portrait-coordinate">CAMEROUN<br>GROUPE SANGUIN O+</span></div>
         <div class="about-content reveal">
-          <p class="about-intro">Je suis <strong>Tchamba Hilaire Rodin</strong>, étudiant en informatique à l’Université de Yaoundé I, actuellement en Licence 3, et <strong>fondateur de NOVALABSCLAN</strong>, une organisation Git créé avec des amis pour développer des projets ensemble.</p>
+          <p class="about-intro">Je suis <strong>Tchamba Hilaire Rodin</strong>, étudiant en informatique à l’Université de Yaoundé I, actuellement en Licence 3, et <strong>fondateur de NOVALABSCLAN</strong>, une organisation créée avec un groupe d’amis pour concevoir et développer des projets numériques ensemble.</p>
           <p>Mes stages m’ont conduit vers l’<strong>administration des réseaux et systèmes</strong>, le <strong>support informatique</strong> et le <strong>développement d’applications</strong>. J’y ai développé une approche pratique de la supervision, de la maintenance et du diagnostic des environnements techniques.</p>
           <p>Dévoué et travailleur, je suis passionné par l’apprentissage continu et le développement professionnel. Je maîtrise le travail d’équipe, la gestion du temps et l’atteinte efficace des objectifs, avec la volonté de contribuer positivement au succès de l’organisation.</p>
           <div class="facts"><div class="fact"><span class="fact-value text">L3</span><span class="fact-label">Licence 3 en informatique · Université de Yaoundé I</span></div><div class="fact"><span class="fact-value text">R&amp;S</span><span class="fact-label">Réseaux, systèmes &amp; support</span></div><div class="fact"><span class="fact-value text">FR / EN</span><span class="fact-label">Français et anglais</span></div></div>
@@ -398,7 +405,7 @@
       <div class="section-heading reveal"><p class="eyebrow"><span class="section-number">04</span> — INITIATIVE</p><h2 id="founder-title">Fondateur de<br><span class="muted-heading">NOVALABSCLAN.</span></h2></div>
       <article class="founder-card reveal">
         <span class="founder-mark" aria-hidden="true">NL</span>
-        <div><span class="timeline-kicker">FONDATEUR · ORGANISATION GIT</span><h3>NOVALABSCLAN</h3><p>J’ai fondé NOVALABSCLAN avec des amis : une organisation Git où nous développons des projets ensemble. Pour en savoir plus ou discuter d’une collaboration, vous pouvez me contacter directement.</p><div class="founder-tags"><span>Git</span><span>Projets collaboratifs</span><span>Travail en équipe</span></div></div>
+        <div><span class="timeline-kicker">FONDATEUR · ORGANISATION</span><h3>NOVALABSCLAN</h3><p>J’ai fondé NOVALABSCLAN avec un groupe d’amis, une organisation dédiée à la conception et au développement de projets numériques. Nous y construisons des solutions concrètes autour du développement logiciel et de l’innovation numérique, en répondant à des problèmes réels.</p><div class="founder-tags"><span>Développement logiciel</span><span>Innovation numérique</span><span>Projets collaboratifs</span><span>Travail en équipe</span></div></div>
         <div class="founder-actions"><a class="founder-github" href="https://github.com/NovaLabsClan" target="_blank" rel="noopener noreferrer">Voir sur GitHub <span aria-hidden="true">↗</span></a><a class="founder-link" href="#contact">Me contacter <span aria-hidden="true">↗</span></a></div>
       </article>
     </section>
@@ -446,7 +453,26 @@
       </div>
     </section>
     <section class="certifications shell pad" id="activites" aria-labelledby="activites-title">
-      <div class="section-heading section-heading-row reveal"><div><p class="eyebrow"><span class="section-number">07</span> — ACTIVITÉS COMPLÉMENTAIRES</p><h2 id="activites-title">Activités<br><span class="muted-heading">en dehors de l’informatique.</span></h2></div><p class="section-description">Des engagements qui renforcent mon sens des responsabilités, ma pédagogie et ma polyvalence.</p></div>
+      <div class="section-heading section-heading-row reveal"><div><p class="eyebrow"><span class="section-number">07</span> — CERTIFICATIONS &amp; ACTIVITÉS</p><h2 id="activites-title">Certifications<br><span class="muted-heading">&amp; activités.</span></h2></div><p class="section-description">Certifications obtenues et engagements qui renforcent ma pratique, ma pédagogie et mon sens des responsabilités.</p></div>
+      <div class="cert-grid">
+        <a class="cert-card cert-card-media-card reveal" href="images/certificat-xcodepath-fullstack-path-complet.jpg" target="_blank" rel="noopener noreferrer">
+          <img src="images/certificat-xcodepath-fullstack-path-complet.jpg" alt="Certificat X Code-Path Path complet — Programmation Web Full Stack, délivré à Tchamba Hilaire Rodin" loading="lazy">
+          <div class="cert-card-body"><span class="timeline-kicker">AOÛT 2026 · CERTIFICAT · X CODE-PATH</span><h3>Programmation Web Full Stack — Path complet</h3><p>Parcours spécialisé complété avec succès (10/10 modules validés, score moyen 15/20, cohorte 2026-A).</p><span class="cert-link">Voir l’image <span aria-hidden="true">↗</span></span></div>
+        </a>
+        <a class="cert-card cert-card-media-card reveal" href="images/certificat-xcodepath-fullstack-cracker.jpg" target="_blank" rel="noopener noreferrer">
+          <img src="images/certificat-xcodepath-fullstack-cracker.jpg" alt="Certificat X Code-Path Cracker — Programmation Web Full Stack, délivré à Tchamba Hilaire Rodin" loading="lazy">
+          <div class="cert-card-body"><span class="timeline-kicker">AOÛT 2026 · CERTIFICAT · X CODE-PATH</span><h3>Programmation Web Full Stack — Cracker</h3><p>Phase Cracker complétée : projet d’équipe pluridisciplinaire (PM, Dev, Designer, DevOps, Marketeur, IA), score moyen 13/20.</p><span class="cert-link">Voir l’image <span aria-hidden="true">↗</span></span></div>
+        </a>
+        <a class="cert-card cert-card-media-card reveal" href="images/certificat-participation-devfest-yaounde-2026.jpg" target="_blank" rel="noopener noreferrer">
+          <img src="images/certificat-participation-devfest-yaounde-2026.jpg" alt="Certificat de participation DevFest Yaoundé 2026 délivré à Hilaire Tchamba" loading="lazy">
+          <div class="cert-card-body"><span class="timeline-kicker">21 NOV. 2026 · PARTICIPATION · GDG YAOUNDÉ</span><h3>DevFest Yaoundé 2026</h3><p>Participation active en tant qu’attendee au DevFest Yaoundé, événement Google Developer Group dédié à l’innovation tech et au partage communautaire.</p><span class="cert-link">Voir l’image <span aria-hidden="true">↗</span></span></div>
+        </a>
+        <a class="cert-card cert-card-media-card reveal" href="images/certificat-summit-participants.jpg" target="_blank" rel="noopener noreferrer">
+          <img src="images/certificat-summit-participants.jpg" alt="Certificat de participation Summit délivré à Tchamba Hilaire Rodin" loading="lazy">
+          <div class="cert-card-body"><span class="timeline-kicker">2026 · CERTIFICAT DE PARTICIPATION</span><h3>Summit — Participant</h3><p>Certificat de participation délivré à Tchamba Hilaire Rodin.</p><span class="cert-link">Voir l’image <span aria-hidden="true">↗</span></span></div>
+        </a>
+      </div>
+      <p class="eyebrow reveal" style="margin:38px 0 20px;color:#82919b">ACTIVITÉS COMPLÉMENTAIRES</p>
       <div class="cert-grid">
         <article class="cert-card reveal"><span class="cert-card-mark" aria-hidden="true">PT</span><div><span class="timeline-kicker">DEPUIS 2024 · COURS DE RÉPÉTITION</span><h3>PYTHAGORE TEACHERS</h3><p>Soutien scolaire en matières scientifiques (cours de répétition).</p></div></article>
         <article class="cert-card reveal"><span class="cert-card-mark" aria-hidden="true">CH</span><div><span class="timeline-kicker">CHANTIER</span><h3>Technicien de chantier</h3><p>Interventions en plomberie et travaux techniques sur chantier.</p></div></article>
